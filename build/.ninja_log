@@ -1,0 +1,10 @@
+# ninja log v7
+26	1738	7972179154276337	CMakeFiles/cpp_http_server.dir/src/main.cpp.obj	16a82fd01b2760d1
+1273	1598	7937636243842500	cpp_http_server.exe	4b092dc8b0248ee9
+77	3940	7937635185143942	CMakeFiles/cpp_http_server.dir/src/http_parser.cpp.obj	c2259c3c11f96fa4
+87	6953	7937635185244213	CMakeFiles/cpp_http_server.dir/src/http_io.cpp.obj	7a9dff6260652382
+33	1407	7937635419525230	CMakeFiles/cpp_http_server.dir/src/router.cpp.obj	92912fdc6c232987
+35	1272	7937636231476372	CMakeFiles/cpp_http_server.dir/src/http_response.cpp.obj	b17a1adb509003b6
+32	3456	7972176928906366	CMakeFiles/cpp_http_server.dir/src/connection_handler.cpp.obj	4fece18ac29c93ef
+33	3224	7973882893349119	CMakeFiles/cpp_http_server.dir/src/thread_pool.cpp.obj	a54faad2326bd5c1
+3225	3502	7973882925275067	cpp_http_server.exe	d8c31008953647b0

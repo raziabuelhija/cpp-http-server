@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/Users/Razi/Desktop/cpp-http-server/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/Razi/Desktop/cpp-http-server/include -g -std=gnu++20 -o CMakeFiles\\cpp_http_server.dir\\src\\main.cpp.obj -c C:\\Users\\Razi\\Desktop\\cpp-http-server\\src\\main.cpp",
+  "file": "C:/Users/Razi/Desktop/cpp-http-server/src/main.cpp",
+  "output": "C:/Users/Razi/Desktop/cpp-http-server/build/CMakeFiles/cpp_http_server.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Razi/Desktop/cpp-http-server/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/Razi/Desktop/cpp-http-server/include -g -std=gnu++20 -o CMakeFiles\\cpp_http_server.dir\\src\\http_parser.cpp.obj -c C:\\Users\\Razi\\Desktop\\cpp-http-server\\src\\http_parser.cpp",
+  "file": "C:/Users/Razi/Desktop/cpp-http-server/src/http_parser.cpp",
+  "output": "C:/Users/Razi/Desktop/cpp-http-server/build/CMakeFiles/cpp_http_server.dir/src/http_parser.cpp.obj"
+},
+{
+  "directory": "C:/Users/Razi/Desktop/cpp-http-server/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/Razi/Desktop/cpp-http-server/include -g -std=gnu++20 -o CMakeFiles\\cpp_http_server.dir\\src\\http_io.cpp.obj -c C:\\Users\\Razi\\Desktop\\cpp-http-server\\src\\http_io.cpp",
+  "file": "C:/Users/Razi/Desktop/cpp-http-server/src/http_io.cpp",
+  "output": "C:/Users/Razi/Desktop/cpp-http-server/build/CMakeFiles/cpp_http_server.dir/src/http_io.cpp.obj"
+},
+{
+  "directory": "C:/Users/Razi/Desktop/cpp-http-server/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/Razi/Desktop/cpp-http-server/include -g -std=gnu++20 -o CMakeFiles\\cpp_http_server.dir\\src\\router.cpp.obj -c C:\\Users\\Razi\\Desktop\\cpp-http-server\\src\\router.cpp",
+  "file": "C:/Users/Razi/Desktop/cpp-http-server/src/router.cpp",
+  "output": "C:/Users/Razi/Desktop/cpp-http-server/build/CMakeFiles/cpp_http_server.dir/src/router.cpp.obj"
+},
+{
+  "directory": "C:/Users/Razi/Desktop/cpp-http-server/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/Razi/Desktop/cpp-http-server/include -g -std=gnu++20 -o CMakeFiles\\cpp_http_server.dir\\src\\http_response.cpp.obj -c C:\\Users\\Razi\\Desktop\\cpp-http-server\\src\\http_response.cpp",
+  "file": "C:/Users/Razi/Desktop/cpp-http-server/src/http_response.cpp",
+  "output": "C:/Users/Razi/Desktop/cpp-http-server/build/CMakeFiles/cpp_http_server.dir/src/http_response.cpp.obj"
+},
+{
+  "directory": "C:/Users/Razi/Desktop/cpp-http-server/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/Razi/Desktop/cpp-http-server/include -g -std=gnu++20 -o CMakeFiles\\cpp_http_server.dir\\src\\connection_handler.cpp.obj -c C:\\Users\\Razi\\Desktop\\cpp-http-server\\src\\connection_handler.cpp",
+  "file": "C:/Users/Razi/Desktop/cpp-http-server/src/connection_handler.cpp",
+  "output": "C:/Users/Razi/Desktop/cpp-http-server/build/CMakeFiles/cpp_http_server.dir/src/connection_handler.cpp.obj"
+},
+{
+  "directory": "C:/Users/Razi/Desktop/cpp-http-server/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/Razi/Desktop/cpp-http-server/include -g -std=gnu++20 -o CMakeFiles\\cpp_http_server.dir\\src\\thread_pool.cpp.obj -c C:\\Users\\Razi\\Desktop\\cpp-http-server\\src\\thread_pool.cpp",
+  "file": "C:/Users/Razi/Desktop/cpp-http-server/src/thread_pool.cpp",
+  "output": "C:/Users/Razi/Desktop/cpp-http-server/build/CMakeFiles/cpp_http_server.dir/src/thread_pool.cpp.obj"
+}
+]
