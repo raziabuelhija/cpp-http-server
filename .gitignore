@@ -1,0 +1,9 @@
+﻿# build output
+build/
+
+# VS Code settings (optional)
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
